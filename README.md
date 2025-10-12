@@ -6,7 +6,7 @@
   <img src="https://atmosmps.sirv.com/Images/this_is_fine_capa_wg1a6r-1210x544.png?w=700" alt="dev life"/>
 </p>
 
-🌐 *My place on internet: [Personal Page](https://atmosmps.github.io/).*
+🌐 *My place on internet: [Personal Page](https://atmosmaciel.github.io/).*
 
 ---
 
